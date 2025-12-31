@@ -1,0 +1,106 @@
+# Dependencies
+node_modules/
+vendor/
+package-lock.json
+composer.lock
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+public/build/
+public/hot/
+
+# Environment files
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+.fleet/
+.nova/
+.zed/
+
+# Cache
+.cache/
+*.cache
+.eslintcache
+*.tsbuildinfo
+.phpunit.result.cache
+.phpunit.cache/
+
+# Testing
+coverage/
+.nyc_output/
+__screenshots__/
+cypress/videos/
+cypress/screenshots/
+
+# Laravel specific
+/storage/*.key
+/storage/pail
+/storage/app/public
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+!storage/app/public/.gitignore
+!storage/framework/.gitignore
+!storage/framework/cache/.gitignore
+!storage/framework/cache/data/.gitignore
+!storage/framework/sessions/.gitignore
+!storage/framework/testing/.gitignore
+!storage/framework/views/.gitignore
+!storage/logs/.gitignore
+/bootstrap/cache/*
+!bootstrap/cache/.gitignore
+
+# Database
+*.sqlite
+*.sqlite-journal
+*.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Auth files
+auth.json
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
